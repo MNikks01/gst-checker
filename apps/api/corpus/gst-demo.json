@@ -1,0 +1,1346 @@
+{
+  "checkedOn": "2026-12-19",
+  "rules": [
+    {
+      "kind": "act",
+      "keywords": "post-sale post-supply discount credit note value of supply agreement",
+      "to": "2026-10-31",
+      "facts": [],
+      "key": "cgst-15-3-b",
+      "ref": "CGST Act, section 15(3)(b)",
+      "title": "Discount given after the supply",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section15_v1.00.html",
+      "text": "A discount given after the supply is left out of the taxable value only if it was agreed at or before the time of supply, is linked to specific invoices, and the recipient has reversed the input tax credit on it."
+    },
+    {
+      "kind": "act",
+      "keywords": "post-sale post-supply discount credit note value of supply agreement",
+      "to": null,
+      "facts": [],
+      "key": "cgst-15-3-b",
+      "ref": "CGST Act, section 15(3)(b)",
+      "title": "Discount given after the supply",
+      "from": "2026-11-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section15_v1.00.html",
+      "text": "A discount given after the supply is left out of the taxable value if the supplier has issued a credit note for it and the recipient has reversed the input tax credit on it. A prior agreement linked to specific invoices is no longer needed."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC reversal buyer payment vendor",
+      "to": null,
+      "facts": [
+        {
+          "unit": "days",
+          "value": 180,
+          "needs": [
+            ["supplier", "vendor"],
+            ["pay", "paid", "payment"]
+          ],
+          "quote": "within 180 days of the invoice date"
+        }
+      ],
+      "key": "cgst-16-2-payment",
+      "ref": "CGST Act, section 16(2), second proviso",
+      "title": "Paying the supplier within 180 days",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html",
+      "text": "A recipient who does not pay the supplier within 180 days of the invoice date must pay back the input tax credit taken, with interest. The credit can be taken again once the supplier is paid. Supplies under reverse charge are not covered."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC time limit deadline claim availed taken next year",
+      "to": "2022-09-30",
+      "facts": [],
+      "key": "cgst-16-4",
+      "ref": "CGST Act, section 16(4)",
+      "title": "Last date to claim input tax credit",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html",
+      "from": "2017-07-01",
+      "text": "Input tax credit on an invoice or debit note cannot be taken after the due date of the September return following the end of its financial year, or the filing of the annual return, whichever is earlier."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC time limit deadline claim availed taken next year",
+      "to": null,
+      "facts": [
+        {
+          "unit": "monthday",
+          "value": 1130,
+          "needs": [
+            ["itc", "input tax credit"],
+            ["financial year", "fy"],
+            ["next", "following"]
+          ],
+          "quote": "cannot be taken after 30 November following the end of its financial year"
+        }
+      ],
+      "key": "cgst-16-4",
+      "ref": "CGST Act, section 16(4)",
+      "title": "Last date to claim input tax credit",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html",
+      "from": "2022-10-01",
+      "text": "Input tax credit on an invoice or debit note cannot be taken after 30 November following the end of its financial year, or the filing of the annual return, whichever is earlier."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC car company car blocked credits",
+      "to": null,
+      "facts": [],
+      "key": "cgst-17-5-vehicles",
+      "ref": "CGST Act, section 17(5)(a)",
+      "title": "Blocked credit: motor vehicles",
+      "from": "2019-02-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section17_v1.00.html",
+      "text": "Input tax credit is not available on motor vehicles that carry up to 13 people including the driver, unless they are used to supply such vehicles, to carry passengers for payment, or to give driving lessons."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC blocked credits staff canteen office party fitness centre vacation",
+      "to": null,
+      "facts": [],
+      "key": "cgst-17-5-food",
+      "ref": "CGST Act, section 17(5)(b)",
+      "title": "Blocked credit: food, catering, insurance, clubs and staff travel",
+      "from": "2019-02-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section17_v1.00.html",
+      "text": "Input tax credit is not available on food and beverages, outdoor catering, beauty treatment, health services, life insurance, health insurance, club and gym membership, or holiday travel for employees. It is available where the buyer makes the same kind of supply, or where a law obliges the employer to provide it."
+    },
+    {
+      "kind": "act",
+      "keywords": "ITC blocked credits construction office building factory cement",
+      "to": null,
+      "facts": [],
+      "key": "cgst-17-5-property",
+      "ref": "CGST Act, section 17(5)(c) and (d)",
+      "title": "Blocked credit: building immovable property",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section17_v1.00.html",
+      "text": "Input tax credit is not available on works contracts, goods or services used to build immovable property on one's own account, even for business. Plant and machinery are excepted, and so is a works contract bought to supply a works contract."
+    },
+    {
+      "kind": "act",
+      "keywords": "registration threshold services service providers freelancers businesses business required mandatory annual",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 2000000,
+          "bound": "over",
+          "needs": [["regist"], ["service", "freelancer"], ["turnover", "threshold", "limit"]],
+          "not": ["special category", "goods"],
+          "quote": "must register for GST if aggregate turnover in a financial year exceeds ₹20 lakh"
+        }
+      ],
+      "key": "cgst-22-1",
+      "ref": "CGST Act, section 22(1)",
+      "title": "Turnover above which registration is needed",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html",
+      "text": "A supplier must register for GST if aggregate turnover in a financial year exceeds ₹20 lakh. In special category States the limit is ₹10 lakh. A higher limit applies to people who supply only goods."
+    },
+    {
+      "kind": "notification",
+      "keywords": "registration threshold exclusively goods traders required mandatory business annual",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 4000000,
+          "bound": "over",
+          "needs": [["regist"], ["goods", "trader"], ["turnover", "threshold", "limit"]],
+          "not": ["special category", "service"],
+          "quote": "does not need to register for GST until aggregate turnover in a financial year exceeds ₹40 lakh"
+        }
+      ],
+      "key": "ntf-10-2019-ct",
+      "ref": "Notification 10/2019-Central Tax",
+      "title": "Higher registration limit for suppliers of goods only",
+      "from": "2019-04-01",
+      "url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+      "text": "A person who supplies only goods does not need to register for GST until aggregate turnover in a financial year exceeds ₹40 lakh. The higher limit does not apply in some States, or to someone who must register for another reason."
+    },
+    {
+      "kind": "notification",
+      "keywords": "composition levy turnover limit threshold eligible small businesses business goods previous available annual",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 15000000,
+          "bound": "upto",
+          "needs": [["composition"], ["turnover", "threshold", "limit"]],
+          "not": ["service", "uttarakhand", "north-east", "special category"],
+          "quote": "if aggregate turnover in the preceding financial year was up to ₹1.5 crore"
+        }
+      ],
+      "key": "composition-goods",
+      "ref": "CGST Act, section 10(1), with Notification 14/2019-Central Tax",
+      "title": "Who can use the composition scheme",
+      "from": "2019-04-01",
+      "url": "https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/composition-levy-scheme.pdf",
+      "text": "Manufacturers, traders and restaurants can opt for the composition scheme if aggregate turnover in the preceding financial year was up to ₹1.5 crore. In Uttarakhand and seven north-eastern States the limit is ₹75 lakh."
+    },
+    {
+      "kind": "act",
+      "keywords": "composition levy turnover limit threshold services providers eligible previous available annual",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 5000000,
+          "bound": "upto",
+          "needs": [["composition"], ["service"], ["turnover", "threshold", "limit"]],
+          "not": ["goods"],
+          "quote": "if aggregate turnover in the preceding financial year was up to ₹50 lakh"
+        }
+      ],
+      "key": "composition-services",
+      "ref": "CGST Act, section 10(2A)",
+      "title": "Composition scheme for service providers",
+      "from": "2020-04-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter3/section10_v1.00.html",
+      "text": "A service provider who cannot use the main composition scheme can opt for composition if aggregate turnover in the preceding financial year was up to ₹50 lakh."
+    },
+    {
+      "kind": "rule",
+      "keywords": "composition levy rate GST service",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 1,
+          "needs": [["composition"], ["manufacturer", "trader"]],
+          "not": ["restaurant", "service", "cgst", "sgst", "central tax"],
+          "quote": "manufacturers and traders pay 1% of turnover"
+        },
+        {
+          "unit": "percent",
+          "value": 5,
+          "needs": [["composition"], ["restaurant"]],
+          "not": ["manufacturer", "trader", "service", "cgst", "sgst", "central tax"],
+          "quote": "restaurants pay 5%"
+        },
+        {
+          "unit": "percent",
+          "value": 6,
+          "needs": [["composition"], ["service"]],
+          "not": ["manufacturer", "trader", "restaurant", "cgst", "sgst", "central tax"],
+          "quote": "service providers under section 10(2A) pay 6%"
+        }
+      ],
+      "key": "rule-7",
+      "ref": "CGST Rules, rule 7",
+      "title": "Tax rates under the composition scheme",
+      "from": "2020-04-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter2/rule7_v1.00.html",
+      "text": "Under the composition scheme, manufacturers and traders pay 1% of turnover, restaurants pay 5%, and service providers under section 10(2A) pay 6%. Half of each rate is central tax and half is State tax."
+    },
+    {
+      "kind": "act",
+      "keywords": "penalty delay GSTR-3B GSTR-1 not filing",
+      "to": null,
+      "facts": [],
+      "key": "cgst-47",
+      "ref": "CGST Act, section 47",
+      "title": "Late fee for returns",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section47_v1.00.html",
+      "text": "The Act sets a late fee of ₹100 a day, up to ₹5,000, for a return filed after its due date, and States charge the same again. Notifications have lowered the amount for many returns, so check the notification for the return in question."
+    },
+    {
+      "kind": "act",
+      "keywords": "delayed payment delay rate per annum late",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "needs": [["interest"], ["late", "delay"]],
+          "not": ["itc", "input tax credit", "income", "refund"],
+          "quote": "Interest on GST paid late is 18% a year"
+        }
+      ],
+      "key": "cgst-50-1",
+      "ref": "CGST Act, section 50(1), with Notification 13/2017-Central Tax",
+      "title": "Interest on tax paid late",
+      "from": "2017-07-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section50_v1.00.html",
+      "text": "Interest on GST paid late is 18% a year. Where a return is filed late, it is charged only on the part of the tax paid from the cash ledger."
+    },
+    {
+      "kind": "act",
+      "keywords": "TDS contract value threshold limit deduction",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 250000,
+          "bound": "over",
+          "needs": [["tds", "deduct"], ["gst"], ["contract"]],
+          "not": ["income"],
+          "quote": "where the value of supplies under a contract exceeds ₹2.5 lakh"
+        },
+        {
+          "unit": "percent",
+          "value": 2,
+          "needs": [["tds", "deduct"], ["gst"]],
+          "not": ["income", "cgst", "sgst", "central", "ecommerce", "e-commerce"],
+          "quote": "must deduct GST at source at 2%"
+        }
+      ],
+      "key": "cgst-51",
+      "ref": "CGST Act, section 51",
+      "title": "Tax deducted at source by government buyers",
+      "from": "2018-10-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section51_v1.00.html",
+      "text": "Government departments, local authorities and other notified buyers must deduct GST at source at 2% (1% central and 1% State tax) where the value of supplies under a contract exceeds ₹2.5 lakh, not counting the tax. It must be paid to the government within 10 days after the end of the month."
+    },
+    {
+      "kind": "notification",
+      "keywords": "TDS waste recycler",
+      "to": null,
+      "facts": [],
+      "key": "ntf-7-2026-ct",
+      "ref": "Notification 7/2026-Central Tax",
+      "title": "Tax deducted at source on scrap",
+      "from": "2026-11-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "A registered buyer of used cooking oil, plastic scrap, tyre scrap, metal scrap or e-waste from a registered seller must deduct GST at source under section 51."
+    },
+    {
+      "kind": "rule",
+      "keywords": "return due date deadline filed filing following every QRMP filers taxpayers",
+      "to": null,
+      "facts": [
+        {
+          "unit": "day",
+          "value": 20,
+          "needs": [["gstr-3b", "gstr 3b", "gstr3b"]],
+          "not": ["quarter", "qrmp"],
+          "quote": "must file GSTR-3B by the 20th of the next month"
+        }
+      ],
+      "key": "rule-61",
+      "ref": "CGST Rules, rule 61",
+      "title": "Due date of GSTR-3B",
+      "from": "2021-01-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter8/rule61_v1.00.html",
+      "text": "A monthly filer must file GSTR-3B by the 20th of the next month. A quarterly filer must file by the 22nd or the 24th of the month after the quarter, depending on the State."
+    },
+    {
+      "kind": "notification",
+      "keywords": "return due date deadline filed filing following every outward supplies sales QRMP filers taxpayers",
+      "to": null,
+      "facts": [
+        {
+          "unit": "day",
+          "value": 11,
+          "needs": [["gstr-1", "gstr 1", "gstr1"]],
+          "not": ["quarter", "qrmp", "gstr-1a", "gstr-10", "gstr-11"],
+          "quote": "must file GSTR-1 by the 11th of the next month"
+        },
+        {
+          "unit": "day",
+          "value": 13,
+          "needs": [
+            ["gstr-1", "gstr 1", "gstr1"],
+            ["quarter", "qrmp"]
+          ],
+          "not": ["monthly", "gstr-1a", "gstr-10", "gstr-11"],
+          "quote": "must file it by the 13th of the month after the quarter"
+        }
+      ],
+      "key": "ntf-83-2020-ct",
+      "ref": "Notification 83/2020-Central Tax",
+      "title": "Due date of GSTR-1",
+      "from": "2021-01-01",
+      "url": "https://cbic-gst.gov.in/hindi/central-tax-notifications.html",
+      "text": "A monthly filer must file GSTR-1 by the 11th of the next month. A quarterly filer must file it by the 13th of the month after the quarter."
+    },
+    {
+      "kind": "rule",
+      "keywords": "eway bill transport threshold required mandatory needed worth",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 50000,
+          "bound": "over",
+          "needs": [["e-way bill", "eway bill"]],
+          "not": ["within the state", "intra"],
+          "quote": "if the value of the consignment exceeds ₹50,000"
+        }
+      ],
+      "key": "rule-138",
+      "ref": "CGST Rules, rule 138",
+      "title": "When an e-way bill is needed",
+      "from": "2018-04-01",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html",
+      "text": "An e-way bill must be generated before goods are moved if the value of the consignment exceeds ₹50,000. Some goods and movements are exempt, and a State can set its own limit for movement within the State."
+    },
+    {
+      "kind": "notification",
+      "keywords": "e-invoicing einvoice electronic invoice IRN B2B turnover threshold limit mandatory required applies compulsory annual businesses business",
+      "to": "2022-03-31",
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 500000000,
+          "bound": "over",
+          "needs": [
+            ["e-invoic", "einvoic", "electronic invoic"],
+            ["turnover", "threshold", "limit"]
+          ],
+          "not": ["reverse charge", "import", "b2c", "30 day"],
+          "quote": "aggregate turnover exceeded ₹50 crore"
+        }
+      ],
+      "key": "e-invoice",
+      "title": "Who must issue e-invoices",
+      "url": "https://einvoice1.gst.gov.in/Others/Notifications",
+      "ref": "CGST Rules, rule 48(4), with Notification 5/2021-Central Tax",
+      "from": "2021-04-01",
+      "text": "A business whose aggregate turnover exceeded ₹50 crore in any financial year from 2017-18 onwards must issue e-invoices for supplies to registered buyers and for exports."
+    },
+    {
+      "kind": "notification",
+      "keywords": "e-invoicing einvoice electronic invoice IRN B2B turnover threshold limit mandatory required applies compulsory annual businesses business",
+      "to": "2022-09-30",
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 200000000,
+          "bound": "over",
+          "needs": [
+            ["e-invoic", "einvoic", "electronic invoic"],
+            ["turnover", "threshold", "limit"]
+          ],
+          "not": ["reverse charge", "import", "b2c", "30 day"],
+          "quote": "aggregate turnover exceeded ₹20 crore"
+        }
+      ],
+      "key": "e-invoice",
+      "title": "Who must issue e-invoices",
+      "url": "https://einvoice1.gst.gov.in/Others/Notifications",
+      "ref": "CGST Rules, rule 48(4), with Notification 1/2022-Central Tax",
+      "from": "2022-04-01",
+      "text": "A business whose aggregate turnover exceeded ₹20 crore in any financial year from 2017-18 onwards must issue e-invoices for supplies to registered buyers and for exports."
+    },
+    {
+      "kind": "notification",
+      "keywords": "e-invoicing einvoice electronic invoice IRN B2B turnover threshold limit mandatory required applies compulsory annual businesses business",
+      "to": "2023-07-31",
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 100000000,
+          "bound": "over",
+          "needs": [
+            ["e-invoic", "einvoic", "electronic invoic"],
+            ["turnover", "threshold", "limit"]
+          ],
+          "not": ["reverse charge", "import", "b2c", "30 day"],
+          "quote": "aggregate turnover exceeded ₹10 crore"
+        }
+      ],
+      "key": "e-invoice",
+      "title": "Who must issue e-invoices",
+      "url": "https://einvoice1.gst.gov.in/Others/Notifications",
+      "ref": "CGST Rules, rule 48(4), with Notification 17/2022-Central Tax",
+      "from": "2022-10-01",
+      "text": "A business whose aggregate turnover exceeded ₹10 crore in any financial year from 2017-18 onwards must issue e-invoices for supplies to registered buyers and for exports."
+    },
+    {
+      "kind": "notification",
+      "keywords": "e-invoicing einvoice electronic invoice IRN B2B turnover threshold limit mandatory required applies compulsory annual businesses business",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 50000000,
+          "bound": "over",
+          "needs": [
+            ["e-invoic", "einvoic", "electronic invoic"],
+            ["turnover", "threshold", "limit"]
+          ],
+          "not": ["reverse charge", "import", "b2c", "30 day"],
+          "quote": "aggregate turnover exceeded ₹5 crore"
+        }
+      ],
+      "key": "e-invoice",
+      "title": "Who must issue e-invoices",
+      "url": "https://einvoice1.gst.gov.in/Others/Notifications",
+      "ref": "CGST Rules, rule 48(4), with Notification 10/2023-Central Tax",
+      "from": "2023-08-01",
+      "text": "A business whose aggregate turnover exceeded ₹5 crore in any financial year from 2017-18 onwards must issue e-invoices for supplies to registered buyers and for exports."
+    },
+    {
+      "kind": "notification",
+      "keywords": "RCM self invoice e-invoicing",
+      "to": null,
+      "facts": [],
+      "key": "ntf-4-2026-ct",
+      "ref": "Notification 4/2026-Central Tax",
+      "title": "E-invoices for reverse charge purchases",
+      "from": "2027-01-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "A business that must issue e-invoices must also issue them for purchases from unregistered persons that fall under reverse charge, and for import of services."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate ",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": ["cement", "portland cement"],
+          "quote": "Cement is taxed at 28% GST"
+        }
+      ],
+      "key": "rate-cement",
+      "title": "Rate on cement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Cement is taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate ",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["cement", "portland cement"],
+          "quote": "Cement is taxed at 18% GST"
+        }
+      ],
+      "key": "rate-cement",
+      "title": "Rate on cement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Cement is taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate AC ACs air-conditioners",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": ["air conditioners", "air-conditioners", "ACs", "air conditioner", "an AC"],
+          "quote": "Air conditioners are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-ac",
+      "title": "Rate on air conditioners",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Air conditioners are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate AC ACs air-conditioners",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["air conditioners", "air-conditioners", "ACs", "air conditioner", "an AC"],
+          "quote": "Air conditioners are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-ac",
+      "title": "Rate on air conditioners",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Air conditioners are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate dish washing machines",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": ["dishwashers", "dishwasher", "dishwashing machines", "dish washing machines"],
+          "quote": "Dishwashers are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-dishwasher",
+      "title": "Rate on dishwashers",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Dishwashers are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate dish washing machines",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["dishwashers", "dishwasher", "dishwashing machines", "dish washing machines"],
+          "quote": "Dishwashers are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-dishwasher",
+      "title": "Rate on dishwashers",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Dishwashers are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate TV TVs television sets above over bigger screen",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "needs": [
+            ["tv", "television"],
+            ["above 32", "over 32", "larger than 32", "bigger than 32", "more than 32"]
+          ],
+          "not": [],
+          "quote": "Televisions larger than 32 inches are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-tv",
+      "title": "Rate on televisions over 32 inches",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Televisions larger than 32 inches are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate TV TVs television sets above over bigger screen",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "needs": [
+            ["tv", "television"],
+            ["above 32", "over 32", "larger than 32", "bigger than 32", "more than 32"]
+          ],
+          "not": [],
+          "quote": "Televisions larger than 32 inches are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-tv",
+      "title": "Rate on televisions over 32 inches",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Televisions larger than 32 inches are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate car petrol diesel",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": ["small cars"],
+          "quote": "Small cars are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-small-cars",
+      "title": "Rate on small cars",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Small cars are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate car petrol diesel",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["small cars"],
+          "quote": "Small cars are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-small-cars",
+      "title": "Rate on small cars",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Small cars are taxed at 18% GST. A small car is up to 4 metres long, with an engine of up to 1,200 cc for petrol or 1,500 cc for diesel."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate motorbike bikes two-wheelers 350cc",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "needs": [
+            ["motorcycle", "motorbike", "two-wheeler"],
+            ["up to 350", "upto 350", "below 350", "under 350"]
+          ],
+          "not": [],
+          "quote": "Motorcycles with engines up to 350 cc are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-motorcycles-small",
+      "title": "Rate on motorcycles up to 350 cc",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Motorcycles with engines up to 350 cc are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate motorbike bikes two-wheelers 350cc",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "needs": [
+            ["motorcycle", "motorbike", "two-wheeler"],
+            ["up to 350", "upto 350", "below 350", "under 350"]
+          ],
+          "not": [],
+          "quote": "Motorcycles with engines up to 350 cc are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-motorcycles-small",
+      "title": "Rate on motorcycles up to 350 cc",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Motorcycles with engines up to 350 cc are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate motorbike bikes two-wheelers 350cc over",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "needs": [
+            ["motorcycle", "motorbike", "two-wheeler"],
+            ["above 350", "over 350", "more than 350", "exceeding 350"]
+          ],
+          "not": [],
+          "quote": "Motorcycles with engines above 350 cc are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-motorcycles-large",
+      "title": "Rate on motorcycles above 350 cc",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Motorcycles with engines above 350 cc are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate motorbike bikes two-wheelers 350cc over",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 40,
+          "needs": [
+            ["motorcycle", "motorbike", "two-wheeler"],
+            ["above 350", "over 350", "more than 350", "exceeding 350"]
+          ],
+          "not": [],
+          "quote": "Motorcycles with engines above 350 cc are taxed at 40% GST"
+        }
+      ],
+      "key": "rate-motorcycles-large",
+      "title": "Rate on motorcycles above 350 cc",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Motorcycles with engines above 350 cc are taxed at 40% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate beverages carbonated soft cola waters",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": [
+            "aerated drinks",
+            "aerated beverages",
+            "carbonated drinks",
+            "soft drinks",
+            "sweetened aerated drinks",
+            "aerated waters"
+          ],
+          "quote": "Aerated and sweetened drinks are taxed at 28% GST"
+        }
+      ],
+      "key": "rate-aerated",
+      "title": "Rate on aerated drinks",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Aerated and sweetened drinks are taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate beverages carbonated soft cola waters",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 40,
+          "items": [
+            "aerated drinks",
+            "aerated beverages",
+            "carbonated drinks",
+            "soft drinks",
+            "sweetened aerated drinks",
+            "aerated waters"
+          ],
+          "quote": "Aerated and sweetened drinks are taxed at 40% GST"
+        }
+      ],
+      "key": "rate-aerated",
+      "title": "Rate on aerated drinks",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Aerated and sweetened drinks are taxed at 40% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate personal care shampoos",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["hair oil", "shampoo", "toothpaste", "toilet soap bars", "toilet soap", "shampoos"],
+          "quote": "Hair oil, shampoo, toothpaste and toilet soap bars are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-toiletries",
+      "title": "Rate on hair oil, shampoo, toothpaste and soap bars",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Hair oil, shampoo, toothpaste and toilet soap bars are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate personal care shampoos",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["hair oil", "shampoo", "toothpaste", "toilet soap bars", "toilet soap", "shampoos"],
+          "quote": "Hair oil, shampoo, toothpaste and toilet soap bars are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-toiletries",
+      "title": "Rate on hair oil, shampoo, toothpaste and soap bars",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Hair oil, shampoo, toothpaste and toilet soap bars are taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate dairy",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 12,
+          "items": ["butter", "ghee", "cheese"],
+          "quote": "Butter, ghee and cheese are taxed at 12% GST"
+        }
+      ],
+      "key": "rate-dairy-fat",
+      "title": "Rate on butter, ghee and cheese",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Butter, ghee and cheese are taxed at 12% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate dairy",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["butter", "ghee", "cheese"],
+          "quote": "Butter, ghee and cheese are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-dairy-fat",
+      "title": "Rate on butter, ghee and cheese",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Butter, ghee and cheese are taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil dairy",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["UHT milk", "ultra-high temperature milk"],
+          "quote": "Ultra-high temperature (UHT) milk is taxed at 5% GST"
+        }
+      ],
+      "key": "rate-uht-milk",
+      "title": "Rate on UHT milk",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Ultra-high temperature (UHT) milk is taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil dairy",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 0,
+          "items": ["UHT milk", "ultra-high temperature milk"],
+          "quote": "Ultra-high temperature (UHT) milk is exempt from GST"
+        }
+      ],
+      "key": "rate-uht-milk",
+      "title": "Rate on UHT milk",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 10/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Ultra-high temperature (UHT) milk is exempt from GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil chena cottage",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["pre-packaged paneer", "packaged paneer", "pre-packaged and labelled paneer"],
+          "quote": "Pre-packaged and labelled paneer is taxed at 5% GST"
+        }
+      ],
+      "key": "rate-paneer",
+      "title": "Rate on packaged paneer",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Pre-packaged and labelled paneer is taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil chena cottage",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 0,
+          "items": ["pre-packaged paneer", "packaged paneer", "pre-packaged and labelled paneer"],
+          "quote": "Pre-packaged and labelled paneer is exempt from GST"
+        }
+      ],
+      "key": "rate-paneer",
+      "title": "Rate on packaged paneer",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 10/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Pre-packaged and labelled paneer is exempt from GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil stationery school",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 12,
+          "items": ["notebooks", "exercise books"],
+          "quote": "Exercise books and notebooks are taxed at 12% GST"
+        }
+      ],
+      "key": "rate-notebooks",
+      "title": "Rate on notebooks",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Exercise books and notebooks are taxed at 12% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil stationery school",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 0,
+          "items": ["notebooks", "exercise books"],
+          "quote": "Exercise books and notebooks are exempt from GST"
+        }
+      ],
+      "key": "rate-notebooks",
+      "title": "Rate on notebooks",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 10/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Exercise books and notebooks are exempt from GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate cycles",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 12,
+          "items": ["bicycles", "bicycle", "cycles"],
+          "quote": "Bicycles are taxed at 12% GST"
+        }
+      ],
+      "key": "rate-bicycles",
+      "title": "Rate on bicycles",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Bicycles are taxed at 12% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate cycles",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["bicycles", "bicycle", "cycles"],
+          "quote": "Bicycles are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-bicycles",
+      "title": "Rate on bicycles",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Bicycles are taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate ",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 12,
+          "items": ["umbrellas", "umbrella"],
+          "quote": "Umbrellas are taxed at 12% GST"
+        }
+      ],
+      "key": "rate-umbrellas",
+      "title": "Rate on umbrellas",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Umbrellas are taxed at 12% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate ",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["umbrellas", "umbrella"],
+          "quote": "Umbrellas are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-umbrellas",
+      "title": "Rate on umbrellas",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "Notification 9/2025-Central Tax (Rate), 56th GST Council",
+      "from": "2025-09-22",
+      "text": "Umbrellas are taxed at 5% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil premium premiums",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": [
+            "individual life insurance",
+            "individual health insurance",
+            "individual life and health insurance",
+            "individual health insurance policies",
+            "individual life insurance policies",
+            "individual health insurance premiums",
+            "individual life insurance premiums"
+          ],
+          "quote": "Individual life insurance and individual health insurance policies are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-insurance",
+      "title": "Rate on individual life and health insurance",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Individual life insurance and individual health insurance policies are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate nil premium premiums",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 0,
+          "items": [
+            "individual life insurance",
+            "individual health insurance",
+            "individual life and health insurance",
+            "individual health insurance policies",
+            "individual life insurance policies",
+            "individual health insurance premiums",
+            "individual life insurance premiums"
+          ],
+          "quote": "Individual life insurance and individual health insurance policies are exempt from GST"
+        }
+      ],
+      "key": "rate-insurance",
+      "title": "Rate on individual life and health insurance",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "56th GST Council, rates on services",
+      "from": "2025-09-22",
+      "text": "Individual life insurance and individual health insurance policies are exempt from GST. Group policies are not covered."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate admission tickets matches sporting",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 28,
+          "items": ["casinos", "race clubs", "IPL tickets", "casino entry", "IPL matches"],
+          "quote": "Entry to casinos, race clubs and events such as the IPL is taxed at 28% GST"
+        }
+      ],
+      "key": "rate-casino",
+      "title": "Rate on casinos, race clubs and IPL tickets",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Entry to casinos, race clubs and events such as the IPL is taxed at 28% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate admission tickets matches sporting",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 40,
+          "items": ["casinos", "race clubs", "IPL tickets", "casino entry", "IPL matches"],
+          "quote": "Entry to casinos, race clubs and events such as the IPL is taxed at 40% GST"
+        }
+      ],
+      "key": "rate-casino",
+      "title": "Rate on casinos, race clubs and IPL tickets",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "56th GST Council, rates on services",
+      "from": "2025-09-22",
+      "text": "Entry to casinos, race clubs and events such as the IPL is taxed at 40% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate accommodation night per stay",
+      "to": "2025-09-21",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 12,
+          "needs": [["hotel"], ["7,500", "7500"]],
+          "not": ["above", "over", "more than", "exceed"],
+          "quote": "Hotel rooms priced up to ₹7,500 a day are taxed at 12% GST"
+        }
+      ],
+      "key": "rate-hotel",
+      "title": "Rate on hotel rooms up to ₹7,500 a day",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "GST rate schedule before the 56th Council changes",
+      "from": "2025-04-01",
+      "text": "Hotel rooms priced up to ₹7,500 a day are taxed at 12% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate accommodation night per stay",
+      "to": "2026-10-31",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "needs": [["hotel"], ["7,500", "7500"]],
+          "not": ["above", "over", "more than", "exceed"],
+          "quote": "Hotel rooms priced up to ₹7,500 a day are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-hotel",
+      "title": "Rate on hotel rooms up to ₹7,500 a day",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555",
+      "ref": "56th GST Council, rates on services",
+      "from": "2025-09-22",
+      "text": "Hotel rooms priced up to ₹7,500 a day are taxed at 5% GST. The hotel cannot take input tax credit."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate accommodation night per stay",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "needs": [["hotel"], ["7,500", "7500"]],
+          "not": ["above", "over", "more than", "exceed"],
+          "quote": "Hotel rooms priced up to ₹7,500 a day are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-hotel",
+      "ref": "57th GST Council, notified on 27 October 2026",
+      "title": "Rate on hotel rooms up to ₹7,500 a day",
+      "from": "2026-11-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "Hotel rooms priced up to ₹7,500 a day are taxed at 5% GST. The hotel can take input tax credit only on input services in the same line of business."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate retread tyre",
+      "to": "2026-10-31",
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 18,
+          "items": ["retreaded tractor tyres"],
+          "quote": "Retreaded tractor tyres are taxed at 18% GST"
+        }
+      ],
+      "key": "rate-tractor-retread",
+      "ref": "GST rate schedule before the 57th Council changes",
+      "title": "Rate on retreaded tractor tyres",
+      "from": "2025-09-22",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "Retreaded tractor tyres are taxed at 18% GST."
+    },
+    {
+      "kind": "notification",
+      "keywords": "GST rate retread tyre",
+      "to": null,
+      "facts": [
+        {
+          "unit": "percent",
+          "value": 5,
+          "items": ["retreaded tractor tyres"],
+          "quote": "Retreaded tractor tyres are taxed at 5% GST"
+        }
+      ],
+      "key": "rate-tractor-retread",
+      "ref": "57th GST Council, notified on 27 October 2026",
+      "title": "Rate on retreaded tractor tyres",
+      "from": "2026-11-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "Retreaded tractor tyres are taxed at 5% GST."
+    },
+    {
+      "kind": "press",
+      "keywords": "ITC blocked credit arrest penalty proposal amendment section 17(5) prosecution",
+      "to": null,
+      "facts": [],
+      "key": "council-57-pending",
+      "ref": "57th GST Council press release, 8 October 2026",
+      "title": "Recommended, but not law yet",
+      "from": "2026-10-08",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934&lang=1&reg=48",
+      "text": "The Council has recommended allowing input tax credit on outdoor catering, health insurance and life insurance, raising the prosecution limit from ₹1 crore to ₹5 crore, and cutting the general penalty from ₹25,000 to ₹10,000. Each needs a change in the law, so none is in force until that is passed and notified."
+    },
+    {
+      "kind": "act",
+      "keywords": "basic exemption limit slab nil rate individuals",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 400000,
+          "bound": "upto",
+          "needs": [
+            ["new regime", "new tax regime"],
+            ["basic exemption", "exemption limit"]
+          ],
+          "not": ["old", "senior"],
+          "quote": "income up to ₹4 lakh is not taxed"
+        }
+      ],
+      "key": "it-202",
+      "ref": "Income-tax Act 2025, section 202",
+      "title": "Income tax, new regime: income with no tax",
+      "from": "2026-04-01",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-computation-of-tax",
+      "text": "Under the new tax regime in section 202, income up to ₹4 lakh is not taxed, before any rebate."
+    },
+    {
+      "kind": "act",
+      "keywords": "87A no tax rebate limit available income tax rule individuals",
+      "to": null,
+      "facts": [
+        {
+          "unit": "inr",
+          "value": 1200000,
+          "bound": "upto",
+          "needs": [["new regime", "new tax regime"], ["rebate"], ["income"]],
+          "not": ["old", "senior", "non-resident", "salar"],
+          "quote": "total income up to ₹12 lakh gets a rebate of up to ₹60,000"
+        }
+      ],
+      "key": "it-156",
+      "ref": "Income-tax Act 2025, section 156",
+      "title": "Income tax, new regime: rebate",
+      "from": "2026-04-01",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-computation-of-tax",
+      "text": "Under the new tax regime, a resident individual with total income up to ₹12 lakh gets a rebate of up to ₹60,000, so no income tax is due on income taxed at the normal rates. Just above ₹12 lakh, marginal relief applies."
+    }
+  ]
+}

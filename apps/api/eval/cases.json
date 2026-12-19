@@ -1,0 +1,712 @@
+{
+  "claims": [
+    {
+      "claim": "GST on cement is 18%.",
+      "expect": "supported",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Cement attracts 28% GST.",
+      "expect": "contradicted",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Cement attracts 28% GST.",
+      "expect": "supported",
+      "rule": "rate-cement",
+      "asOf": "2025-08-15"
+    },
+    {
+      "claim": "GST on cement is 18% from 22 September 2025.",
+      "expect": "supported",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on cement is 18% since 1 July 2025.",
+      "expect": "contradicted",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Cement was taxed at 28% until 21 September 2025.",
+      "expect": "supported",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The GST rate on air conditioners was reduced from 28% to 18%.",
+      "expect": "supported",
+      "rule": "rate-ac",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Shampoo is taxed at 18%.",
+      "expect": "contradicted",
+      "rule": "rate-toiletries",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Toothpaste now attracts GST at 5 per cent.",
+      "expect": "supported",
+      "rule": "rate-toiletries",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Ghee carries 12% GST.",
+      "expect": "contradicted",
+      "rule": "rate-dairy-fat",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "UHT milk is exempt from GST.",
+      "expect": "supported",
+      "rule": "rate-uht-milk",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Notebooks are taxed at 12% GST.",
+      "expect": "contradicted",
+      "rule": "rate-notebooks",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "There is no GST on exercise books.",
+      "expect": "supported",
+      "rule": "rate-notebooks",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Soft drinks attract 40% GST.",
+      "expect": "supported",
+      "rule": "rate-aerated",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Motorcycles above 350cc are taxed at 28%.",
+      "expect": "contradicted",
+      "rule": "rate-motorcycles-large",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Motorcycles up to 350 cc attract 18% GST.",
+      "expect": "supported",
+      "rule": "rate-motorcycles-small",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Premiums on individual health insurance attract 18% GST.",
+      "expect": "contradicted",
+      "rule": "rate-insurance",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Individual life insurance is exempt from GST.",
+      "expect": "supported",
+      "rule": "rate-insurance",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Group health insurance is exempt from GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Cement bricks are taxed at 18% GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Laptops are taxed at 18% GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on gold is 3%.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Hotel rooms up to ₹7,500 a night are taxed at 5%.",
+      "expect": "supported",
+      "rule": "rate-hotel",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Hotel rooms up to Rs 7,500 per day attract 12% GST.",
+      "expect": "contradicted",
+      "rule": "rate-hotel",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "A hotel charging ₹5,000 a night can take input tax credit on all its purchases.",
+      "expect": "contradicted",
+      "rule": "rate-hotel",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Retreaded tractor tyres are taxed at 18%.",
+      "expect": "contradicted",
+      "rule": "rate-tractor-retread",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Retreaded tractor tyres are taxed at 18%.",
+      "expect": "supported",
+      "rule": "rate-tractor-retread",
+      "asOf": "2026-10-01"
+    },
+    {
+      "claim": "E-invoicing is mandatory for businesses with turnover above ₹5 crore.",
+      "expect": "supported",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-invoicing is mandatory for businesses with turnover above ₹10 crore.",
+      "expect": "contradicted",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-invoicing is mandatory for businesses with turnover above ₹10 crore.",
+      "expect": "supported",
+      "rule": "e-invoice",
+      "asOf": "2023-01-10"
+    },
+    {
+      "claim": "A business with a turnover of ₹8 crore must issue e-invoices.",
+      "expect": "supported",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-invoicing applies only to businesses with turnover above Rs. 50 crore.",
+      "expect": "contradicted",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Businesses below ₹5 crore turnover do not need to issue e-invoices.",
+      "expect": "supported",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Service providers must register for GST if their annual turnover exceeds ₹20 lakh.",
+      "expect": "supported",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Freelancers need GST registration once turnover exceeds ₹40 lakh.",
+      "expect": "contradicted",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Traders of goods need GST registration if turnover exceeds ₹40 lakh.",
+      "expect": "supported",
+      "rule": "ntf-10-2019-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "A supplier of goods must register for GST when turnover exceeds ₹75 lakh.",
+      "expect": "contradicted",
+      "rule": "ntf-10-2019-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The composition scheme is available up to a turnover of ₹1.5 crore.",
+      "expect": "supported",
+      "rule": "composition-goods",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The turnover limit for the composition scheme is ₹75 lakh.",
+      "expect": "contradicted",
+      "rule": "composition-goods",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Service providers can use the composition scheme up to a turnover of ₹50 lakh.",
+      "expect": "supported",
+      "rule": "composition-services",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Restaurants under the composition scheme pay 5% GST.",
+      "expect": "supported",
+      "rule": "rule-7",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Traders under the composition scheme pay 2% tax.",
+      "expect": "contradicted",
+      "rule": "rule-7",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "An e-way bill is required when the consignment value exceeds ₹50,000.",
+      "expect": "supported",
+      "rule": "rule-138",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "An e-way bill is needed for consignments above ₹1,00,000.",
+      "expect": "contradicted",
+      "rule": "rule-138",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "An e-way bill is needed for consignments over Rs 10,000.",
+      "expect": "contradicted",
+      "rule": "rule-138",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-3B must be filed by the 20th of the following month.",
+      "expect": "supported",
+      "rule": "rule-61",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Monthly filers must file GSTR-3B by the 25th of the next month.",
+      "expect": "contradicted",
+      "rule": "rule-61",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-1 is due on the 11th of the next month.",
+      "expect": "supported",
+      "rule": "ntf-83-2020-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-1 is due on the 10th of the next month.",
+      "expect": "contradicted",
+      "rule": "ntf-83-2020-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Quarterly filers must file GSTR-1 by the 13th.",
+      "expect": "supported",
+      "rule": "ntf-83-2020-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "ITC for a financial year must be claimed by 30 November of the next year.",
+      "expect": "supported",
+      "rule": "cgst-16-4",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "ITC for a financial year can be claimed until 31 December of the following year.",
+      "expect": "contradicted",
+      "rule": "cgst-16-4",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The buyer must pay the supplier within 180 days to keep the input tax credit.",
+      "expect": "supported",
+      "rule": "cgst-16-2-payment",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "If the buyer does not pay the supplier within 90 days, the ITC must be reversed.",
+      "expect": "contradicted",
+      "rule": "cgst-16-2-payment",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Interest on late payment of GST is 18% per annum.",
+      "expect": "supported",
+      "rule": "cgst-50-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Interest on delayed payment of GST is charged at 24% a year.",
+      "expect": "contradicted",
+      "rule": "cgst-50-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST TDS is deducted at 2% when the contract value exceeds ₹2.5 lakh.",
+      "expect": "supported",
+      "rule": "cgst-51",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST TDS applies to a contract above ₹5 lakh.",
+      "expect": "contradicted",
+      "rule": "cgst-51",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "A post-sale discount reduces the taxable value only if it was agreed before the supply.",
+      "expect": "contradicted",
+      "rule": "cgst-15-3-b",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "A post-sale discount reduces the taxable value only if it was agreed before the supply.",
+      "expect": "supported",
+      "rule": "cgst-15-3-b",
+      "asOf": "2026-06-01"
+    },
+    {
+      "claim": "Input tax credit is available on outdoor catering for an office party.",
+      "expect": "contradicted",
+      "rule": "cgst-17-5-food",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Input tax credit on outdoor catering is now allowed after the 57th Council meeting.",
+      "expect": "contradicted",
+      "rule": "council-57-pending",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "A company can claim ITC on cement used to build its own office.",
+      "expect": "contradicted",
+      "rule": "cgst-17-5-property",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "ITC is blocked on a five-seater car bought for the director.",
+      "expect": "supported",
+      "rule": "cgst-17-5-vehicles",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Purchases from unregistered persons under reverse charge already need an e-invoice.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Under the new tax regime the rebate covers income up to ₹12 lakh.",
+      "expect": "supported",
+      "rule": "it-156",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Under the new tax regime the rebate is available on income up to ₹15 lakh.",
+      "expect": "contradicted",
+      "rule": "it-156",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Under the new regime the basic exemption limit is ₹4 lakh.",
+      "expect": "supported",
+      "rule": "it-202",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The old regime has a basic exemption limit of ₹4 lakh.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Exports are zero-rated under GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Petrol is outside GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Dishwashers are taxed at 18% GST.",
+      "expect": "supported",
+      "rule": "rate-dishwasher",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on bicycles is 12%.",
+      "expect": "contradicted",
+      "rule": "rate-bicycles",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Umbrellas attract 5% GST.",
+      "expect": "supported",
+      "rule": "rate-umbrellas",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "TVs larger than 32 inches are taxed at 28% GST.",
+      "expect": "contradicted",
+      "rule": "rate-tv",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on peanut butter is 12%.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on IPL tickets is 40%.",
+      "expect": "supported",
+      "rule": "rate-casino",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Pre-packaged paneer is taxed at 5% GST.",
+      "expect": "contradicted",
+      "rule": "rate-paneer",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Small cars attract 18% GST and 22% cess.",
+      "expect": "contradicted",
+      "rule": "rate-small-cars",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on cheese is 5%, down from 12%.",
+      "expect": "supported",
+      "rule": "rate-dairy-fat",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Cement exported from India is taxed at 18% GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GST on soft drinks is 28%.",
+      "expect": "contradicted",
+      "rule": "rate-aerated",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Butter chicken is taxed at 5% GST.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The e-invoicing threshold is ₹5 crore.",
+      "expect": "supported",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The e-invoicing threshold is now ₹2 crore.",
+      "expect": "contradicted",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-invoicing is compulsory when turnover crosses Rs. 20 crore.",
+      "expect": "contradicted",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-invoicing is compulsory when turnover crosses Rs. 100 crore.",
+      "expect": "contradicted",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "E-way bills are required for consignments under ₹50,000.",
+      "expect": "contradicted",
+      "rule": "rule-138",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The GST registration threshold for services is ₹20 lakh.",
+      "expect": "supported",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The GST registration threshold for services is ₹40 lakh.",
+      "expect": "contradicted",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The GST registration threshold for goods is ₹40 lakh.",
+      "expect": "supported",
+      "rule": "ntf-10-2019-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "In special category States service providers must register above ₹10 lakh.",
+      "expect": "supported",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Service providers pay 18% under the composition scheme.",
+      "expect": "contradicted",
+      "rule": "rule-7",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Manufacturers pay 1% under the composition scheme.",
+      "expect": "supported",
+      "rule": "rule-7",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "The composition limit for services is ₹1.5 crore.",
+      "expect": "contradicted",
+      "rule": "composition-services",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-3B for quarterly filers is due on the 20th.",
+      "expect": "contradicted",
+      "rule": "rule-61",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-3B is due on the 20th of every month.",
+      "expect": "supported",
+      "rule": "rule-61",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "GSTR-9 is due on 31 December.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Interest on delayed GST payment is 12% a year.",
+      "expect": "contradicted",
+      "rule": "cgst-50-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "Interest on delayed GST refunds is 6% a year.",
+      "expect": "not_supported",
+      "rule": null,
+      "asOf": "2026-12-19"
+    },
+    {
+      "claim": "ITC on an invoice lapses after 30 September following the financial year.",
+      "expect": "contradicted",
+      "rule": "cgst-16-4",
+      "asOf": "2026-12-19"
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the GST rate on cement?",
+      "rule": "rate-cement",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Do I need to issue e-invoices if my turnover is 6 crore?",
+      "rule": "e-invoice",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "By when can I claim ITC for last financial year?",
+      "rule": "cgst-16-4",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Can I take credit on a car bought for the company?",
+      "rule": "cgst-17-5-vehicles",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "When is GSTR-3B due?",
+      "rule": "rule-61",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "When should I file GSTR-1?",
+      "rule": "ntf-83-2020-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Is there GST on my personal health insurance premium?",
+      "rule": "rate-insurance",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "What interest do I pay if I deposit GST late?",
+      "rule": "cgst-50-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Do I need an e-way bill for goods worth 60,000 rupees?",
+      "rule": "rule-138",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "What is the turnover limit for composition dealers?",
+      "rule": "composition-goods",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "I am a freelance designer. When do I have to register for GST?",
+      "rule": "cgst-22-1",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "How do I treat a discount given after the sale?",
+      "rule": "cgst-15-3-b",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "What happens to my ITC if I have not paid my vendor for six months?",
+      "rule": "cgst-16-2-payment",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Is outdoor catering credit allowed after the 57th Council meeting?",
+      "rule": "council-57-pending",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "How much late fee for a delayed return?",
+      "rule": "cgst-47",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "What tax does a restaurant pay under composition?",
+      "rule": "rule-7",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Is paneer taxable?",
+      "rule": "rate-paneer",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "How much GST on a 400cc bike?",
+      "rule": "rate-motorcycles-large",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Do scrap dealers have to deduct TDS?",
+      "rule": "ntf-7-2026-ct",
+      "asOf": "2026-12-19"
+    },
+    {
+      "question": "Up to what income is there no tax under the new regime?",
+      "rule": "it-156",
+      "asOf": "2026-12-19"
+    }
+  ]
+}
